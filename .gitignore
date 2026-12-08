@@ -1,0 +1,11 @@
+# Recordings: too large for GitHub (100 MB limit) and private
+videos/
+audio/
+
+# Transcripts of private meetings
+transcripts/
+
+# Temporary files
+temp_chunk_*.wav
+*.partial
+__pycache__/
